@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FFF8E1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Новая задача"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:hint="Введите заголовок задачи"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:singleLine="true"
+            android:padding="10dp"
+            android:background="@android:drawable/editbox_background"
+            android:textColor="#212121"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:hint="Введите описание задачи"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:inputType="textMultiLine"
+            android:minLines="4"
+            android:gravity="top"
+            android:padding="10dp"
+            android:background="@android:drawable/editbox_background"
+            android:textColor="#212121"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnSaveTask"
+            android:text="Сохранить задачу"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#43A047"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnListTasks"
+            android:text="Список задач"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#81C784"
+            android:textColor="#fff"
+            android:textSize="16sp"/>
+
+
+    </LinearLayout>
+</ScrollView>
+
